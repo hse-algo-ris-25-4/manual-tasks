@@ -2,12 +2,21 @@
 
 Задачи решаются **вручную и оформляются в формате Markdown**, без программного кода. Среда — [Visual Studio Code](https://code.visualstudio.com/). Виртуальное окружение Python здесь **не нужно**.
 
+<<<<<<< HEAD
 Инструкции курса (репозиторий [docs](https://github.com/hse-algo-ris-25-1/docs)):
 
 - [Установка необходимого ПО](https://github.com/hse-algo-ris-25-1/docs/blob/main/installing-software.md) — GitHub, Git, VS Code, клонирование этого репозитория
 - [Структура ветвления](https://github.com/hse-algo-ris-25-1/docs/blob/main/branching-model.md) — чем ручные задания отличаются от программных
 
 Программные задания — в отдельном репозитории [code-tasks](https://github.com/hse-algo-ris-25-1/code-tasks). Правила веток и pull request там **другие**.
+=======
+Инструкции курса (репозиторий [docs](https://github.com/hse-algo-ris-25-4/docs)):
+
+- [Установка необходимого ПО](https://github.com/hse-algo-ris-25-4/docs/blob/main/installing-software.md) — GitHub, Git, VS Code, клонирование этого репозитория
+- [Структура ветвления](https://github.com/hse-algo-ris-25-4/docs/blob/main/branching-model.md) — чем ручные задания отличаются от программных
+
+Программные задания — в отдельном репозитории [code-tasks](https://github.com/hse-algo-ris-25-4/code-tasks). Правила веток и pull request там **другие**.
+>>>>>>> e2ad27ca6d873a77242e8ad6a90baced81f42080
 
 ## С чего начать
 
@@ -27,7 +36,11 @@
 Для работы создайте ветку **от `main`**, например `first-team-task-1`. В `main` напрямую
 не коммитьте.
 
+<<<<<<< HEAD
 Список заданий — в проекте [Алгоритмы и структуры данных 26/27](https://github.com/orgs/hse-algo-ris-25-1/projects/1).
+=======
+Список заданий в этом семестре ведётся на доске Projects организации — ссылка появится здесь, когда будет выдано первое задание.
+>>>>>>> e2ad27ca6d873a77242e8ad6a90baced81f42080
 
 ## Результат выполнения задания: pull request
 
