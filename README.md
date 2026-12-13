@@ -2,21 +2,21 @@
 
 Задачи решаются **вручную и оформляются в формате Markdown**, без программного кода. Среда — [Visual Studio Code](https://code.visualstudio.com/). Виртуальное окружение Python здесь **не нужно**.
 
-<<<<<<< HEAD
+
 Инструкции курса (репозиторий [docs](https://github.com/hse-algo-ris-25-1/docs)):
 
 - [Установка необходимого ПО](https://github.com/hse-algo-ris-25-1/docs/blob/main/installing-software.md) — GitHub, Git, VS Code, клонирование этого репозитория
 - [Структура ветвления](https://github.com/hse-algo-ris-25-1/docs/blob/main/branching-model.md) — чем ручные задания отличаются от программных
 
 Программные задания — в отдельном репозитории [code-tasks](https://github.com/hse-algo-ris-25-1/code-tasks). Правила веток и pull request там **другие**.
-=======
+
 Инструкции курса (репозиторий [docs](https://github.com/hse-algo-ris-25-4/docs)):
 
 - [Установка необходимого ПО](https://github.com/hse-algo-ris-25-4/docs/blob/main/installing-software.md) — GitHub, Git, VS Code, клонирование этого репозитория
 - [Структура ветвления](https://github.com/hse-algo-ris-25-4/docs/blob/main/branching-model.md) — чем ручные задания отличаются от программных
 
 Программные задания — в отдельном репозитории [code-tasks](https://github.com/hse-algo-ris-25-4/code-tasks). Правила веток и pull request там **другие**.
->>>>>>> e2ad27ca6d873a77242e8ad6a90baced81f42080
+
 
 ## С чего начать
 
